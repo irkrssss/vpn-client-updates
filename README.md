@@ -2,14 +2,14 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 30.11.2026, 20:34 CET.
+Обновлено: 02.12.2026, 04:13 CET.
 
 ## HAPP
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
 | [Android, Android TV](https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0) | 4.13.0 | 27.11.2026 | — |
-| [Windows, macOS, Linux](https://github.com/Happ-proxy/happ-desktop/releases/tag/silent_update) | silent_update | 24.11.2026 | — |
+| [Windows, macOS, Linux](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.11) | 4.8.11 | 26.11.2026 | — |
 | [iPhone, iPad, macOS (App Store)](https://apps.apple.com/fr/app/happ-proxy-utility/id6504287215) | 6.4.0 | 11.11.2026 | — |
 | [Apple TV](https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274?platform=tv) | 0.21.0 | 05.11.2026 | — |
 
@@ -17,9 +17,9 @@
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
-| [Android, Android TV](https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.3) | 4.0.3 | 21.11.2026 | — |
-| [Windows, macOS, Linux](https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.1) | 3.9.1 | 14.11.2026 | — |
-| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.4 | 23.11.2026 | — |
+| [Android, Android TV](https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.4) | 4.0.4 | 01.12.2026 | — |
+| [Windows, macOS, Linux](https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.5) | 3.9.5 | 02.12.2026 | — |
+| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.5 | 01.12.2026 | — |
 
 ## Karing
 
