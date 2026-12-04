@@ -2,15 +2,15 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 03.12.2026, 08:57 CET.
+Обновлено: 04.12.2026, 16:09 CET.
 
 ## HAPP
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
 | [Android, Android TV](https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0) | 4.13.0 | 27.11.2026 | — |
-| [Windows, macOS, Linux](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.11) | 4.8.11 | 26.11.2026 | — |
-| [iPhone, iPad, macOS (App Store)](https://apps.apple.com/fr/app/happ-proxy-utility/id6504287215) | 6.4.0 | 11.11.2026 | — |
+| [Windows, macOS, Linux](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.14) | 4.8.14 | 02.12.2026 | — |
+| [iPhone, iPad, macOS (App Store)](https://apps.apple.com/fr/app/happ-proxy-utility/id6504287215) | 6.5.0 | 03.12.2026 | — |
 | [Apple TV](https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274?platform=tv) | 0.21.0 | 05.11.2026 | — |
 
 ## INCY
@@ -19,7 +19,7 @@
 |---|---:|---|---|
 | [Android, Android TV](https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.4) | 4.0.4 | 01.12.2026 | — |
 | [Windows, macOS, Linux](https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.5) | 3.9.5 | 02.12.2026 | — |
-| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.5 | 01.12.2026 | — |
+| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.6 | 03.12.2026 | — |
 
 ## Karing
 
@@ -40,8 +40,8 @@
 |---|---:|---|---|
 | [iPhone, iPad, macOS (Apple Silicon)](https://apps.apple.com/us/app/blancvpn/id6744585772) | 1.11.0 | 11.11.2026 | — |
 | [Android](https://play.google.com/store/apps/details?id=com.blancvpn.app&hl=en&gl=US) | 1.11.0 | 06.11.2026 | — |
-| [Chrome / Chromium (расширение)](https://chromewebstore.google.com/detail/fbnnaeejnbpbbkmnieomfamekibceoob?hl=en) | 1.23.1 | 25.11.2026 | — |
-| [Firefox (расширение)](https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/) | 1.23.1 | 25.11.2026 | — |
+| [Chrome / Chromium (расширение)](https://chromewebstore.google.com/detail/fbnnaeejnbpbbkmnieomfamekibceoob?hl=en) | 1.23.2 | 04.12.2026 | — |
+| [Firefox (расширение)](https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/) | 1.23.2 | 04.12.2026 | — |
 
 <!-- VPN_CLIENT_UPDATES_END -->
 
