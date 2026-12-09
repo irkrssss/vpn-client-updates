@@ -42,8 +42,8 @@
   "blanc_apple": {
     "client": "BlancVPN",
     "platform": "iPhone, iPad, macOS (Apple Silicon)",
-    "version": "1.11.0",
-    "date": "11.11.2026",
+    "version": "1.12.1",
+    "date": "08.12.2026",
     "notes": "—",
     "url": "https://apps.apple.com/us/app/blancvpn/id6744585772"
   },
@@ -58,8 +58,8 @@
   "happ_apple_tv": {
     "client": "HAPP",
     "platform": "Apple TV",
-    "version": "0.21.0",
-    "date": "05.11.2026",
+    "version": "0.23.0",
+    "date": "09.12.2026",
     "notes": "—",
     "url": "https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274?platform=tv"
   },
