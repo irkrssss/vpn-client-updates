@@ -18,18 +18,18 @@
   "incy_android": {
     "client": "INCY",
     "platform": "Android, Android TV",
-    "version": "4.0.6",
-    "date": "07.12.2026",
+    "version": "4.0.7",
+    "date": "15.12.2026",
     "notes": "—",
-    "url": "https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.6"
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.7"
   },
   "incy_desktop": {
     "client": "INCY",
     "platform": "Windows, macOS, Linux",
-    "version": "3.9.10",
-    "date": "10.12.2026",
+    "version": "3.9.11",
+    "date": "15.12.2026",
     "notes": "—",
-    "url": "https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.10"
+    "url": "https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.11"
   },
   "karing_desktop_android": {
     "client": "Karing",
