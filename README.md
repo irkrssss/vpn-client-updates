@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 16.12.2026, 18:27 CET.
+Обновлено: 18.12.2026, 14:07 CET.
 
 ## HAPP
 
@@ -19,7 +19,7 @@
 |---|---:|---|---|
 | [Android, Android TV](https://github.com/INCY-DEV/incy-platforms/releases/tag/android-v4.0.7) | 4.0.7 | 15.12.2026 | — |
 | [Windows, macOS, Linux](https://github.com/INCY-DEV/incy-platforms/releases/tag/desktop-v3.9.11) | 3.9.11 | 15.12.2026 | — |
-| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.8 | 07.12.2026 | — |
+| [iPhone, iPad, macOS (App Store), Apple TV](https://apps.apple.com/us/app/incy/id6756943388) | 2.7.9 | 16.12.2026 | — |
 
 ## Karing
 
