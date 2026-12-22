@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 21.12.2026, 16:53 CET.
+Обновлено: 22.12.2026, 15:26 CET.
 
 ## HAPP
 
@@ -10,7 +10,7 @@
 |---|---:|---|---|
 | [Android, Android TV](https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0) | 4.13.0 | 27.11.2026 | — |
 | [Windows, macOS, Linux](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.17) | 4.8.17 | 04.12.2026 | — |
-| [iPhone, iPad, macOS (App Store)](https://apps.apple.com/fr/app/happ-proxy-utility/id6504287215) | 6.6.0 | 14.12.2026 | — |
+| [iPhone, iPad, macOS (App Store)](https://apps.apple.com/fr/app/happ-proxy-utility/id6504287215) | 6.7.0 | 22.12.2026 | — |
 | [Apple TV](https://apps.apple.com/us/app/happ-proxy-utility-for-tv/id6748297274?platform=tv) | 0.23.0 | 09.12.2026 | — |
 
 ## INCY
