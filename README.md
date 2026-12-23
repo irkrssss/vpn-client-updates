@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 22.12.2026, 15:26 CET.
+Обновлено: 23.12.2026, 15:07 CET.
 
 ## HAPP
 
@@ -25,14 +25,14 @@
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
-| [Android, HarmonyOS, Windows, macOS, Linux](https://github.com/KaringX/karing/releases/tag/v1.2.28.3100) | 1.2.28.3100 | 13.12.2026 | — |
+| [Android, HarmonyOS, Windows, macOS, Linux](https://github.com/KaringX/karing/releases/tag/v1.2.29.3210) | 1.2.29.3210 | 23.12.2026 | — |
 | [iPhone, iPad, Apple TV](https://apps.apple.com/us/app/karing/id6472431552) | 1.2.28.3100 | 14.12.2026 | — |
 
 ## Shadowrocket
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
-| [iPhone, iPad, macOS, Apple TV](https://apps.apple.com/us/app/shadowrocket/id932747118?platform=tv) | 2.2.93 | 29.10.2026 | — |
+| [iPhone, iPad, macOS, Apple TV](https://apps.apple.com/us/app/shadowrocket/id932747118?platform=tv) | 2.2.94 | 22.12.2026 | — |
 
 ## BlancVPN
 
