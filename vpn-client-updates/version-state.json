@@ -34,10 +34,10 @@
   "karing_desktop_android": {
     "client": "Karing",
     "platform": "Android, HarmonyOS, Windows, macOS, Linux",
-    "version": "1.2.29.3210",
-    "date": "23.12.2026",
+    "version": "1.2.29.3212",
+    "date": "24.12.2026",
     "notes": "—",
-    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3210"
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3212"
   },
   "blanc_apple": {
     "client": "BlancVPN",
@@ -106,8 +106,8 @@
   "blanc_firefox": {
     "client": "BlancVPN",
     "platform": "Firefox (расширение)",
-    "version": "1.23.3",
-    "date": "14.12.2026",
+    "version": "1.23.4",
+    "date": "23.12.2026",
     "notes": "—",
     "url": "https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/"
   }

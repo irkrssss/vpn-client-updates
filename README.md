@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 23.12.2026, 15:07 CET.
+Обновлено: 24.12.2026, 15:10 CET.
 
 ## HAPP
 
@@ -25,7 +25,7 @@
 
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
-| [Android, HarmonyOS, Windows, macOS, Linux](https://github.com/KaringX/karing/releases/tag/v1.2.29.3210) | 1.2.29.3210 | 23.12.2026 | — |
+| [Android, HarmonyOS, Windows, macOS, Linux](https://github.com/KaringX/karing/releases/tag/v1.2.29.3212) | 1.2.29.3212 | 24.12.2026 | — |
 | [iPhone, iPad, Apple TV](https://apps.apple.com/us/app/karing/id6472431552) | 1.2.28.3100 | 14.12.2026 | — |
 
 ## Shadowrocket
@@ -41,7 +41,7 @@
 | [iPhone, iPad, macOS (Apple Silicon)](https://apps.apple.com/us/app/blancvpn/id6744585772) | 1.12.1 | 08.12.2026 | — |
 | [Android](https://play.google.com/store/apps/details?id=com.blancvpn.app&hl=en&gl=US) | 1.12.2 | 04.12.2026 | — |
 | [Chrome / Chromium (расширение)](https://chromewebstore.google.com/detail/fbnnaeejnbpbbkmnieomfamekibceoob?hl=en) | 1.23.3 | 14.12.2026 | — |
-| [Firefox (расширение)](https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/) | 1.23.3 | 14.12.2026 | — |
+| [Firefox (расширение)](https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/) | 1.23.4 | 23.12.2026 | — |
 
 <!-- VPN_CLIENT_UPDATES_END -->
 
