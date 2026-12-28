@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 27.12.2026, 14:44 CET.
+Обновлено: 28.12.2026, 18:01 CET.
 
 ## HAPP
 
@@ -26,7 +26,7 @@
 | Платформа | Версия | Дата релиза | Что изменилось |
 |---|---:|---|---|
 | [Android, HarmonyOS, Windows, macOS, Linux](https://github.com/KaringX/karing/releases/tag/v1.2.29.3212) | 1.2.29.3212 | 24.12.2026 | — |
-| [iPhone, iPad, Apple TV](https://apps.apple.com/us/app/karing/id6472431552) | 1.2.28.3100 | 14.12.2026 | — |
+| [iPhone, iPad, Apple TV](https://apps.apple.com/us/app/karing/id6472431552) | 1.2.29.3212 | 27.12.2026 | — |
 
 ## Shadowrocket
 
