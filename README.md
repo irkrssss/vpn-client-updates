@@ -2,7 +2,7 @@
 
 <!-- VPN_CLIENT_UPDATES_START -->
 
-Обновлено: 28.12.2026, 18:01 CET.
+Обновлено: 29.12.2026, 16:16 CET.
 
 ## HAPP
 
@@ -40,7 +40,7 @@
 |---|---:|---|---|
 | [iPhone, iPad, macOS (Apple Silicon)](https://apps.apple.com/us/app/blancvpn/id6744585772) | 1.12.1 | 08.12.2026 | — |
 | [Android](https://play.google.com/store/apps/details?id=com.blancvpn.app&hl=en&gl=US) | 1.12.2 | 04.12.2026 | — |
-| [Chrome / Chromium (расширение)](https://chromewebstore.google.com/detail/fbnnaeejnbpbbkmnieomfamekibceoob?hl=en) | 1.23.3 | 14.12.2026 | — |
+| [Chrome / Chromium (расширение)](https://chromewebstore.google.com/detail/fbnnaeejnbpbbkmnieomfamekibceoob?hl=en) | 1.23.4 | 29.12.2026 | — |
 | [Firefox (расширение)](https://addons.mozilla.org/en-US/firefox/addon/blancvpn-fast-and-secure-proxy/) | 1.23.4 | 23.12.2026 | — |
 
 <!-- VPN_CLIENT_UPDATES_END -->
